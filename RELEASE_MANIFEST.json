@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "ov_coraplus_model.pth",
+      "run": "ov_coraplus",
+      "sha256": "2f3c9e6bedc898bd817fd2fe90e259d55302b810a75bd422f149abadd8d5c47c",
+      "mb": 20.5
+    }
+  ]
+}
